@@ -36,7 +36,7 @@ Anda hanya perlu Rust dan Cargo terinstal untuk menjalankan game ini.
 
 1.  **Clone repositori ini:**
     ```bash
-    git clone [https://github.com/achmadichzan/game-RPG-sederhana.git](https://github.com/achmadichzan/game-RPG-sederhana.git)
+    git clone https://github.com/achmadichzan/game-RPG-sederhana.git
     ```
 
 2.  **Masuk ke direktori proyek:**
