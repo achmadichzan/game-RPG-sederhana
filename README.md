@@ -4,9 +4,6 @@ Selamat datang di Rust RPG Battle! Ini adalah proyek game pertarungan *turn-base
 
 Saksikan dua karakter saling bertarung secara otomatis, atau ambil alih kendali Pahlawan untuk mengalahkan lawan Anda!
 
-![Contoh Tampilan Game](https://i.imgur.com/gYq8O9U.png) 
-*(Anda bisa mengganti URL gambar ini dengan screenshot Anda sendiri nanti)*
-
 ---
 
 ## 🚀 Fitur Utama
